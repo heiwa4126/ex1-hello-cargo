@@ -12,4 +12,4 @@ dependencies = [
 [[package]]
 name = "hello-cargo"
 version = "0.1.0"
-source = "git+https://github.com/heiwa4126/hello-cargo#d3ca604d674511147fce88f36db07359ca50c720"
+source = "git+https://github.com/heiwa4126/hello-cargo#e371208dd812380f5ae82d1319eb6f04e849736e"
